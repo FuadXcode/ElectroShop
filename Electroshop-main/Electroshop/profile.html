@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>ElectroShop - My Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/Profile.css">
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <span class="logo">
+            <i class="fa-solid fa-bolt logo-icon"></i>
+            ElectroShop
+        </span>
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="Authentication.html" class="auth-link">Sign In / Sign Up</a>
+            <a href="profile.html" class="active">My Profile</a>
+
+        </div>
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                <i class="fa fa-moon"></i>
+            </button>
+            <a href="cart.html" class="cart-button" title="View Cart">
+                <i class="fa fa-shopping-cart"></i>
+            </a>
+        </div>
+    </nav>
+    <!-- PROFILE SECTION -->
+    <section class="profile-section">
+        <!-- Profile Card -->
+        <div class="profile-card">
+            <div class="profile-avatar" id="profileAvatar">
+                <i class="fa fa-user"></i>
+            </div>
+            <div class="profile-name name" id="profileName">Fuad Hassan</div>
+            <div class="profile-email email" id="profileEmail">fuad.hassan@email.com</div>
+            <div class="profile-actions">
+                <button id="editProfileBtn"><i class="fa fa-edit"></i> Edit</button>
+                <button id="logoutBtn"><i class="fa fa-sign-out-alt"></i> Logout</button>
+            </div>
+            <div class="profile-details" id="profileDetails">
+                <h3>Account Details</h3>
+                <ul class="profile-details-list">
+                    <li><i class="fa fa-user"></i> Full Name: <span id="detailName" class="name">Fuad Hassan</span></li>
+                    <li><i class="fa fa-envelope"></i> Email: <span id="detailEmail" class="email">fuad.hassan@email.com</span></li>
+                    <!-- <li><i class="fa fa-phone"></i> Phone: <span id="detailPhone">+254 700 123 456</span></li>
+                    <li><i class="fa fa-map-marker-alt"></i> Address: <span id="detailAddress">Easleigh, Nairobi, Kenya</span></li> -->
+                </ul>
+            </div>
+            <form class="profile-edit-form" id="profileEditForm">
+                <label for="editName">Full Name</label>
+                <input type="text" id="editName" value="Fuad Hassan" required>
+                <label for="editEmail">Email</label>
+                <input type="email" id="editEmail" value="fuad.hassan@email.com" required>
+                <label for="editPhone">Phone</label>
+                <input type="text" id="editPhone" value="+254 700 123 456">
+                <label for="editAddress">Address</label>
+                <input type="text" id="editAddress" value="Easleigh, Nairobi, Kenya">
+                <button type="submit" class="profile-save-btn"><i class="fa fa-save"></i> Save</button>
+            </form>
+        </div>
+
+    </section>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-columns">
+            <!-- About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-bolt"></i> ElectroShop
+                </div>
+                <div class="footer-tagline">Powering Your Digital World</div>
+                <div class="footer-mission">
+                    Our mission: To deliver the latest, most reliable electronics with unbeatable service and value.
+                </div>
+                <div class="footer-trust"><i class="fa fa-shield-alt"></i> 100% Genuine Products</div>
+                <div class="footer-trust"><i class="fa fa-headset"></i> 24/7 Support</div>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Quick Links</div>
+                <ul class="footer-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/products.html">Shop</a></li>
+                    <li><a href="/Authentication.html">Sign In / Sign Up</a></li>
+                    <li><a href="/profile.html">My Account</a></li>
+                </ul>
+            </div>
+            <!-- Contact Us -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Contact Us</div>
+                <div style="font-size: 0.97rem; color: #eaf6ff; margin-bottom: 0.5rem;">
+                    <i class="fa fa-map-marker-alt" style="margin-right: 6px; color: var(--accent);"></i>
+                    Easleigh, Nairobi, Kenya
+                </div>
+                <div style="font-size: 0.97rem; color: #eaf6ff; margin-bottom: 0.5rem;">
+                    <i class="fa fa-phone" style="margin-right: 6px; color: var(--accent);"></i>
+                    +254 718 497 332
+                </div>
+                <div style="font-size: 0.97rem; color: #eaf6ff;">
+                    <i class="fa fa-envelope" style="margin-right: 6px; color: var(--accent);"></i>
+                    electroshop873@gmail.com
+                </div>
+            </div>
+            <!-- Customer Support -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Customer Support</div>
+                <ul class="footer-support">
+                    <li><a href="customer care/FAQs.html">FAQs</a></li>
+                    <li><a href="customer care/Shipping & Returns.html">Shipping & Returns</a></li>
+                    <li><a href="customer care/Terms of Service.html">Terms of Service</a></li>
+                    <li><a href="customer care/Privacy Policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <!-- Stay Connected -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Stay Connected</div>
+                <form class="footer-subscribe">
+                    <input type="email" placeholder="Enter your email to get the latest deals" required>
+                    <button type="submit"><i class="fa fa-paper-plane"></i></button>
+                </form>
+                <div class="footer-social">
+                    <a href="https://web.facebook.com/profile.php?id=61577830943419" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/electroshop9795/" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/ElectroSho75308" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.tiktok.com/@electroshop68?" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 ElectroShop. All Rights Reserved.
+        </div>
+    </footer>
+    <script src="js/profile.js"></script>
+    <script src="js/main.js"></script>
+    
+
+</body>
+</html>

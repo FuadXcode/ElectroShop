@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>ElectroShop - Checkout</title>
+    <!-- Font and Icon Links -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Link to the External CSS Stylesheet -->
+    <link rel="stylesheet" href="/css/checkout.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <script src="js/main.js"></script>
+
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-bolt logo-icon"></i>
+            ElectroShop
+        </a>
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="Authentication.html" class="auth-link">Sign In / Sign Up</a>
+            <a href="profile.html">My Profile</a>
+        </div>
+        <div class="nav-right">
+            <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                <i class="fa fa-moon"></i>
+            </button>
+            <a href="cart.html" class="cart-button" title="View Cart">
+                <i class="fa fa-shopping-cart"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- CHECKOUT SECTION -->
+    <main class="checkout-section" id="checkoutSection">
+        <h1 class="checkout-title"><i class="fa fa-credit-card"></i> Checkout</h1>
+        <!-- Content is rendered by JavaScript -->
+        <div class="checkout-content" id="checkoutContent">
+            <!-- JS will render the form and summary here -->
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-columns">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-bolt"></i> ElectroShop
+                </div>
+                <div class="footer-tagline">Powering Your Digital World</div>
+                <div class="footer-mission">
+                    Our mission: To deliver the latest, most reliable electronics with unbeatable service and value.
+                </div>
+                <div class="footer-trust"><i class="fa fa-shield-alt"></i> 100% Genuine Products</div>
+                <div class="footer-trust"><i class="fa fa-headset"></i> 24/7 Support</div>
+            </div>
+            <div class="footer-col">
+                <div class="footer-title">Quick Links</div>
+                <ul class="footer-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/products.html">Shop</a></li>
+                    <li><a href="/Authentication.html">Sign In / Sign Up</a></li>
+                    <li><a href="/profile.html">My Account</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <div class="footer-title">Contact Us</div>
+                <ul class="footer-contact-list">
+                    <li><i class="fa fa-map-marker-alt"></i> Easleigh, Nairobi, Kenya</li>
+                    <li><i class="fa fa-phone"></i> +254 718 497 332</li>
+                    <li><i class="fa fa-envelope"></i> electroshop873@gmail.com</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <div class="footer-title">Customer Support</div>
+                <ul class="footer-support">
+                    <li><a href="FAQs.html">FAQs</a></li>
+                    <li><a href="Shipping & Returns.html">Shipping & Returns</a></li>
+                    <li><a href="Terms of Service.html">Terms of Service</a></li>
+                    <li><a href="Privacy Policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <div class="footer-title">Stay Connected</div>
+                <form class="footer-subscribe">
+                    <input type="email" placeholder="Get the latest deals" required>
+                    <button type="submit"><i class="fa fa-paper-plane"></i></button>
+                </form>
+                <div class="footer-social">
+                    <a href="https://web.facebook.com/profile.php?id=61577830943419" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/electroshop9795/" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/ElectroSho75308" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.tiktok.com/@electroshop68?" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 ElectroShop. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Link to the External JavaScript File -->
+    <script src="/js/checkout.js" defer></script>
+</body>
+</html>

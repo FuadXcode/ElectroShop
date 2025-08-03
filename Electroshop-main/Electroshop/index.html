@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ElectroShop - Powering Your Digital World</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/main.css">
+
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="logo">
+        <i class="fa-solid fa-bolt logo-icon"></i>
+        ElectroShop
+      </span>
+    </div>
+    <div class="nav-menu">
+      <a href="#" class="active">Home</a>
+      <a href="products.html">Products</a>
+      <a href="Authentication.html" class="auth-link">Sign In / Sign Up</a>
+      <a href="profile.html">My profile</a>
+    </div>
+      <div class="nav-right">
+  <!-- Theme Toggle Button -->
+  <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+    <i class="fa fa-moon"></i>
+  </button>
+
+  <!-- Cart Button -->
+  <a href="cart.html" class="cart-button" title="View Cart">
+    <i class="fa fa-shopping-cart"></i>
+  </a>
+</div>
+
+      
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-logo">
+        <i class="fa-solid fa-bolt logo-icon"></i>
+        <span class="logo-text">ElectroShop</span>
+      </div>
+      <div class="tagline">Powering Your Digital World</div>
+      <div class="hero-desc">
+        ElectroShop is your one-stop online destination for the latest and most reliable electronics. From smartphones and laptops to accessories and home tech, we bring top tech brands to your fingertips at unbeatable prices.
+      </div>
+      <a href="products.html" class="cta-btn">Shop Now</a>
+    </div>
+    <div class="hero-video">
+      <video src="Videos/Video_Request_ElectroShop_Phones.mp4" autoplay muted controls loop poster="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"></video>
+      <div class="video-caption">
+        Take a quick tour inside ElectroShop – See what makes us different!
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED CATEGORIES -->
+  <section class="categories-section">
+    <div class="categories-title">Featured Categories</div>
+    <div class="categories-list">
+      <div class="category-card">
+        <i class="fa-solid fa-mobile-screen category-icon"></i>
+        <div class="category-title">Phones</div>
+      </div>
+      <div class="category-card">
+        <i class="fa-solid fa-laptop category-icon"></i>
+        <div class="category-title">Laptops</div>
+      </div>
+      <div class="category-card">
+        <i class="fa-solid fa-headphones category-icon"></i>
+        <div class="category-title">Accessories</div>
+      </div>
+      <div class="category-card">
+        <i class="fa-solid fa-house-signal category-icon"></i>
+        <div class="category-title">Smart Home</div>
+      </div>
+      <div class="category-card">
+        <i class="fa-solid fa-tags category-icon"></i>
+        <div class="category-title">Deals</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS CAROUSEL -->
+  <section class="brands-section">
+    <div class="brands-title">Top Brands We Trust</div>
+    <div class="brands-carousel">
+      <img src="images/Apple logo.jpg" alt="Apple" class="brand-logo" />
+      <img src="images/samsung logo.jpeg" alt="Samsung" class="brand-logo" />
+      <img src="images/microsoft logo.jpg" alt="Microsoft" class="brand-logo" />
+      <img src="images/lenovo logo.jpg" alt="Lenovo" class="brand-logo" />
+      <img src="images/hp logo.jpg" alt="HP" class="brand-logo" />
+      <img src="images/dell logo.jpg" alt="Dell" class="brand-logo" />
+      <img src="images/logitech logo.jpg" alt="Logitech" class="brand-logo" />
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="testimonials-title">What Our Customers Say</div>
+    <div class="testimonial-slider">
+      <div class="testimonial-card">
+        <div>
+          <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i>
+        </div>
+        <div class="testimonial-text">
+          "Fast delivery and genuine products. My new laptop works perfectly."
+        </div>
+        <div class="testimonial-user">
+          <img src="images/AHMED HASSAN.jpg" alt="User" class="testimonial-avatar">
+          <span class="testimonial-name">Ahmed Hassan</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div>
+          <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+        </div>
+        <div class="testimonial-text">
+          "Customer support was super helpful. Got my phone replaced with no hassle. Will shop again!"
+        </div>
+        <div class="testimonial-user">
+          <img src="images/FUAD HASSAN.jpg" alt="User" class="testimonial-avatar">
+          <span class="testimonial-name">Fuad Hassan</span>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div>
+          <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+        </div>
+        <div class="testimonial-text">
+          "Best deals on accessories! The checkout was smooth and easy. Love the site design."
+        </div>
+        <div class="testimonial-user">
+          <img src="images/ABDIMAJID ABDIRAHIM.jpg" alt="User" class="testimonial-avatar">
+          <span class="testimonial-name">Abdimajid Abdirahim</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-columns">
+            <!-- About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-bolt"></i> ElectroShop
+                </div>
+                <div class="footer-tagline">Powering Your Digital World</div>
+                <div class="footer-mission">
+                    Our mission: To deliver the latest, most reliable electronics with unbeatable service and value.
+                </div>
+                <div class="footer-trust"><i class="fa fa-shield-alt"></i> 100% Genuine Products</div>
+                <div class="footer-trust"><i class="fa fa-headset"></i> 24/7 Support</div>
+            </div>
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Quick Links</div>
+                <ul class="footer-links">
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/products.html">Shop</a></li>
+                    <li><a href="/Authentication.html">Sign In / Sign Up</a></li>
+                    <li><a href="/profile.html">My Account</a></li>
+                </ul>
+            </div>
+            <!-- Contact Us -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Contact Us</div>
+                <div style="font-size: 0.97rem; color: #eaf6ff; margin-bottom: 0.5rem;">
+                    <i class="fa fa-map-marker-alt" style="margin-right: 6px; color: var(--accent);"></i>
+                    Easleigh, Nairobi, Kenya
+                </div>
+                <div style="font-size: 0.97rem; color: #eaf6ff; margin-bottom: 0.5rem;">
+                    <i class="fa fa-phone" style="margin-right: 6px; color: var(--accent);"></i>
+                    +254 718 497 332
+                </div>
+                <div style="font-size: 0.97rem; color: #eaf6ff;">
+                    <i class="fa fa-envelope" style="margin-right: 6px; color: var(--accent);"></i>
+                    electroshop873@gmail.com
+                </div>
+            </div>
+            <!-- Customer Support -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Customer Support</div>
+                <ul class="footer-support">
+                    <li><a href="customer care/FAQs.html">FAQs</a></li>
+                    <li><a href="customer care/Shipping & Returns.html">Shipping & Returns</a></li>
+                    <li><a href="customer care/Terms of Service.html">Terms of Service</a></li>
+                    <li><a href="customer care/Privacy Policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <!-- Stay Connected -->
+            <div class="footer-col">
+                <div class="footer-title" style="font-weight:600;margin-bottom:0.7rem;">Stay Connected</div>
+                <form class="footer-subscribe">
+                    <input type="email" placeholder="Enter your email to get the latest deals" required>
+                    <button type="submit"><i class="fa fa-paper-plane"></i></button>
+                </form>
+                <div class="footer-social">
+                    <a href="https://web.facebook.com/profile.php?id=61577830943419" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/electroshop9795/" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/ElectroSho75308" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.tiktok.com/@electroshop68?" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 ElectroShop. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
